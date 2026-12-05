@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Simple steps you can take to protect your information and devices online.">
+    <meta name="author" content="Hubert Abedi Amoah">
+    <title>CyberSafe Ghana | Stay Protected</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/project.css">
+    <link rel="stylesheet" href="styles/project-large.css">
+    <script src="scripts/project.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a class="logo" href="index.html">CyberSafe Ghana</a>
+            <nav>
+                <ul class="navigation">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="threats.html">Cyber Threats</a></li>
+                    <li><a href="protection.html" class="active">Stay Protected</a></li>
+                    <li><a href="report.html">Report an Issue</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-heading">
+            <p class="eyebrow">Make safer choices</p>
+            <h1>How to stay protected online</h1>
+            <p>
+                A few simple habits can make a big difference when using
+                the internet. Start with the tips below.
+            </p>
+        </section>
+
+        <section class="section protection-intro">
+            <img
+                src="images/online-safety.webp"
+                alt="Person using a laptop in a safe working environment"
+                loading="lazy">
+            <p>
+                Online safety is not only about using security software.
+                It also involves making careful decisions about the websites
+                we visit and the information we share.
+            </p>
+        </section>
+
+        <section class="section">
+            <div class="card-grid">
+                <article class="info-card">
+                    <div class="card-icon">🔑</div>
+                    <h2>Use strong passwords</h2>
+                    <p>
+                        Create passwords that are difficult to guess.
+                        Avoid using the same password for every account.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">🔒</div>
+                    <h2>Enable two-factor authentication</h2>
+                    <p>
+                        Use an extra security step when signing in to important
+                        accounts, where the option is available.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">⬆</div>
+                    <h2>Update your devices</h2>
+                    <p>
+                        Install updates for your phone, computer and applications
+                        to get important security improvements.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">🌐</div>
+                    <h2>Check website addresses</h2>
+                    <p>
+                        Look carefully at website addresses before entering
+                        passwords or payment information.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">📱</div>
+                    <h2>Protect personal information</h2>
+                    <p>
+                        Do not share your PIN, passwords or private account
+                        details with other people.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">💾</div>
+                    <h2>Back up important files</h2>
+                    <p>
+                        Keep another copy of important documents and photos
+                        in a safe location.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="checklist-section section">
+            <h2>My online safety checklist</h2>
+            <p>Tick the steps you have already completed.</p>
+
+            <div class="checklist" id="security-checklist">
+                <label>
+                    <input type="checkbox" value="password">
+                    I use strong passwords.
+                </label>
+
+                <label>
+                    <input type="checkbox" value="two-factor">
+                    I use two-factor authentication where possible.
+                </label>
+
+                <label>
+                    <input type="checkbox" value="updates">
+                    I update my devices and applications.
+                </label>
+
+                <label>
+                    <input type="checkbox" value="links">
+                    I check links before opening them.
+                </label>
+
+                <label>
+                    <input type="checkbox" value="privacy">
+                    I keep my PIN and passwords private.
+                </label>
+
+                <label>
+                    <input type="checkbox" value="backup">
+                    I back up important files.
+                </label>
+            </div>
+
+            <p id="checklist-progress" aria-live="polite">
+                You have completed 0 out of 6 steps.
+            </p>
+
+            <button class="button secondary-button" id="reset-checklist" type="button">
+                Reset checklist
+            </button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="current-year"></span> CyberSafe Ghana | Hubert Abedi Amoah</p>
+        <p><a href="references.html">References</a></p>
+    </footer>
+</body>
+</html>

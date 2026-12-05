@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Learn what to do when you experience a cyber incident and find reporting contacts in Ghana.">
+    <meta name="author" content="Hubert Abedi Amoah">
+
+    <title>CyberSafe Ghana | Report an Issue</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="styles/project.css">
+    <link rel="stylesheet" href="styles/project-large.css">
+
+    <!-- JavaScript -->
+    <script src="scripts/project.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <a class="logo" href="index.html">CyberSafe Ghana</a>
+
+            <nav>
+                <ul class="navigation">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="threats.html">Cyber Threats</a></li>
+                    <li><a href="protection.html">Stay Protected</a></li>
+                    <li><a href="report.html" class="active">Report an Issue</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Introduction -->
+        <section class="page-heading">
+            <p class="eyebrow">Take action</p>
+
+            <h1>What to do after a cyber incident</h1>
+
+            <p>
+                If you think you have been targeted by a scam or cyberattack,
+                take steps to protect yourself and report the incident.
+            </p>
+        </section>
+
+        <!-- Reporting Image -->
+        <section class="section report-intro">
+            <img
+                src="images/reporting.webp"
+                alt="Person using a computer to report an online incident"
+                width="498"
+                height="500"
+                loading="lazy">
+        </section>
+
+        <!-- Steps to Take -->
+        <section class="section">
+            <h2>Steps to take</h2>
+
+            <ol class="steps-list">
+                <li>
+                    <h3>Stay calm</h3>
+                    <p>
+                        Do not panic or respond to suspicious messages.
+                    </p>
+                </li>
+
+                <li>
+                    <h3>Protect your accounts</h3>
+                    <p>
+                        Change affected passwords and contact your bank or
+                        service provider if financial information may be at risk.
+                    </p>
+                </li>
+
+                <li>
+                    <h3>Keep evidence</h3>
+                    <p>
+                        Save relevant messages, screenshots and transaction
+                        information. Do not share private details publicly.
+                    </p>
+                </li>
+
+                <li>
+                    <h3>Report the incident</h3>
+                    <p>
+                        Contact the appropriate organization for advice and
+                        assistance.
+                    </p>
+                </li>
+            </ol>
+        </section>
+
+        <!-- Ghana Cybersecurity Contacts -->
+        <section class="contact-section section">
+            <h2>Cybersecurity contacts in Ghana</h2>
+
+            <p>
+                The Cyber Security Authority (CSA) provides information and
+                support for cybersecurity incidents in Ghana.
+            </p>
+
+            <div class="contact-card">
+                <h3>Cyber Security Authority Ghana</h3>
+
+                <p><strong>Call or text:</strong> 292</p>
+                <p><strong>WhatsApp:</strong> 050 160 3111</p>
+                <p><strong>Email:</strong> report@csa.gov.gh</p>
+
+                <p>
+                    <strong>Website:</strong>
+                    <a href="https://www.csa.gov.gh/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        www.csa.gov.gh
+                    </a>
+                </p>
+
+                <p class="small-note">
+                    Check the official CSA website for the latest reporting
+                    instructions and contact details.
+                </p>
+            </div>
+        </section>
+
+        <!-- Practice Incident Form -->
+        <section class="form-section section">
+            <h2>Cyber incident practice form</h2>
+
+            <p>
+                Use this form to practice describing an incident. Do not enter
+                passwords, PINs, bank details or other sensitive information.
+            </p>
+
+            <form id="incident-form">
+                <label for="incident-type">Type of incident</label>
+
+                <select id="incident-type" name="incident-type" required>
+                    <option value="">Select an incident</option>
+                    <option value="Phishing message">Phishing message</option>
+                    <option value="Online financial scam">Online financial scam</option>
+                    <option value="Account access problem">Account access problem</option>
+                    <option value="Malware">Malware</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="incident-date">Date of incident</label>
+
+                <input
+                    type="date"
+                    id="incident-date"
+                    name="incident-date"
+                    required>
+
+                <label for="incident-channel">Where did it happen?</label>
+
+                <select id="incident-channel" name="incident-channel" required>
+                    <option value="">Choose a platform</option>
+                    <option value="Email">Email</option>
+                    <option value="Social media">Social media</option>
+                    <option value="Mobile phone">Mobile phone</option>
+                    <option value="Website">Website</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="incident-description">
+                    Describe what happened
+                </label>
+
+                <textarea
+                    id="incident-description"
+                    name="incident-description"
+                    rows="5"
+                    placeholder="Briefly describe the incident..."
+                    required></textarea>
+
+                <button class="button" type="submit">
+                    Create sample report
+                </button>
+
+                <p id="form-message" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            &copy; <span id="current-year"></span>
+            CyberSafe Ghana | Hubert Abedi Amoah
+        </p>
+
+        <p>
+            <a href="references.html">References</a>
+        </p>
+    </footer>
+</body>
+</html>

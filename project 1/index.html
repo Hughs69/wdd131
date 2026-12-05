@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn how to stay safe online and protect yourself from cyber threats in Ghana.">
+    <meta name="author" content="Hubert Abedi Amoah">
+    <title>CyberSafe Ghana | Home</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/project.css">
+    <link rel="stylesheet" href="styles/project-large.css">
+    <script src="scripts/project.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a class="logo" href="index.html">CyberSafe Ghana</a>
+
+            <nav>
+                <ul class="navigation">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="threats.html">Cyber Threats</a></li>
+                    <li><a href="protection.html">Stay Protected</a></li>
+                    <li><a href="report.html">Report an Issue</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">Think before you click</p>
+                <h1>Stay safe in the digital world</h1>
+                <p>
+                    The internet makes communication, learning and shopping easier.
+                    However, it also comes with risks. Learn how to recognize online
+                    threats and protect your personal information.
+                </p>
+                <a class="button" href="protection.html">Learn how to stay safe</a>
+            </div>
+
+            <div class="hero-image">
+            <img
+               src="images/cybersecurity-hero.webp"
+               alt="Cybersecurity concept showing digital protection"
+               width="1200"
+               height="800"
+               fetchpriority="high">
+            </div>
+        </section>
+
+        <section class="intro section">
+            <h2>Why online safety matters</h2>
+            <p>
+                Many people use the internet every day to communicate, work, study
+                and make payments. Cybercriminals sometimes take advantage of this
+                by sending fake messages, stealing information or accessing accounts
+                without permission.
+            </p>
+            <p>
+                Understanding common cyber threats can help us make better decisions
+                whenever we go online.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Some common cyber threats</h2>
+
+            <div class="card-grid">
+                <article class="info-card">
+                    <img
+                        src="images/phishing.webp"
+                        alt="Example of a suspicious email on a computer"
+                        loading="lazy">
+                    <h3>Phishing</h3>
+                    <p>
+                        Fake emails, messages or websites designed to trick people
+                        into sharing private information.
+                    </p>
+                    <a href="threats.html#phishing">Read more</a>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">⚠</div>
+                    <h3>Malware</h3>
+                    <p>
+                        Harmful software that can damage a device or collect
+                        information without permission.
+                    </p>
+                    <a href="threats.html#malware">Read more</a>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">₵</div>
+                    <h3>Online scams</h3>
+                    <p>
+                        Scammers may use fake offers and messages to steal money
+                        or personal details.
+                    </p>
+                    <a href="threats.html#scams">Read more</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="quiz-section section">
+            <div>
+                <p class="eyebrow">Test your knowledge</p>
+                <h2>Would you recognize a suspicious link?</h2>
+                <p>
+                    Someone sends you a message saying you have won a prize.
+                    The message asks you to click a link and enter your bank details.
+                    What should you do?
+                </p>
+            </div>
+
+            <div class="quiz-box">
+                <button class="quiz-option" data-answer="wrong">
+                    Click the link immediately
+                </button>
+                <button class="quiz-option" data-answer="correct">
+                    Ignore the link and verify the message
+                </button>
+                <button class="quiz-option" data-answer="wrong">
+                    Share the message with friends
+                </button>
+                <p id="quiz-result" aria-live="polite">
+                    Choose an answer to see the result.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="current-year"></span> CyberSafe Ghana | Hubert Abedi Amoah</p>
+        <p><a href="references.html">References</a></p>
+    </footer>
+</body>
+</html>

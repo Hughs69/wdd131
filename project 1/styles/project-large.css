@@ -1,0 +1,130 @@
+
+/*
+   CyberSafe Ghana
+   Large Screen Stylesheet
+   Author: Hubert Abedi Amoah
+*/
+
+/* Tablet and Desktop Layout */
+@media screen and (min-width: 700px) {
+
+    /* Header */
+    .header-content {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .navigation {
+        gap: 0.4rem;
+    }
+
+    .navigation a {
+        padding: 0.7rem 0.9rem;
+    }
+
+    /* Hero Section */
+    .hero {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 2.5rem;
+        padding: 4rem 2rem;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-image img {
+        height: 350px;
+    }
+
+    /* General Sections */
+    .section {
+        padding: 4rem 2rem;
+    }
+
+    .page-heading {
+        padding: 4rem 2rem;
+    }
+
+    /* Cards */
+    .card-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+    }
+
+    .info-card img {
+        height: 190px;
+    }
+
+    /* Quiz */
+    .quiz-section {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    /* Threats */
+    .threat-item {
+        display: grid;
+        grid-template-columns: 70px 1fr;
+        gap: 1.5rem;
+    }
+
+    .threat-content img {
+        max-width: 600px;
+        height: 280px;
+    }
+
+    /* Protection */
+    .protection-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .protection-intro,
+    .report-intro {
+        max-width: 900px;
+    }
+
+    .protection-intro img,
+    .report-intro img {
+        max-height: 400px;
+    }
+
+    /* Reporting */
+    .report-steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Callout */
+    .callout {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+/* Larger Desktop Screens */
+@media screen and (min-width: 1000px) {
+
+    .hero {
+        padding: 5rem max(2rem, calc((100% - 1100px) / 2));
+    }
+
+    .hero-image img {
+        height: 400px;
+    }
+
+    .protection-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .report-steps {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .threat-list {
+        gap: 2.5rem;
+    }
+}
